@@ -1,0 +1,9 @@
+Stock photos from Unsplash (free under the Unsplash License, unsplash.com/license).
+hero.webp, hero-m.webp  unsplash.com/photos/eaanLTG7TCU
+parts.webp              unsplash.com/photos/SRqJ3eli-4I
+cnc.webp                unsplash.com/photos/O6YIDLs4AZE
+cad.webp                unsplash.com/photos/83udtzyaTS4
+automation.webp         unsplash.com/photos/nyAzMQ6Ejgs
+engine.webp             unsplash.com/photos/UZUzvJEvKnI
+lathe.webp              unsplash.com/photos/LeMks09eu4U
+These do not show MPU. Replace the five lab photos with MPU's own before going live.
